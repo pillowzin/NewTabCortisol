@@ -13,8 +13,7 @@ const GRUPOS = [
       { nome: "GitHub",    url: "https://github.com",         cor: "#8b949e" },
       { nome: "Chess.com", url: "https://chess.com",          cor: "#81b64c" },
       { nome: "Lichess",   url: "https://lichess.org",        cor: "#d9d9d9" },
-      { nome: "Songsterr", url: "https://www.songsterr.com/", cor: "#38b0de" },
-      
+      { nome: "Gmail", url:"https://mail.google.com/mail/u/0/", cor: "#f4c430" }
     ],
   },
   {
@@ -24,6 +23,7 @@ const GRUPOS = [
       { nome: "Facebook",  url: "https://facebook.com",                 cor: "#1877f2" },
       { nome: "Discord",   url: "https://discord.com/channels/@me",     cor: "#5865f2" },
       { nome: "WhatsApp",  url: "https://web.whatsapp.com/",            cor: "#25d366" },
+      { nome: "Pinterest",  url: "https://br.pinterest.com/homefeed/",            cor: "#e06666" },
     ],
   },
   {
@@ -31,6 +31,8 @@ const GRUPOS = [
     itens: [
       { nome: "DIO",   url: "https://web.dio.me/track/bootcamp-santander-ciberseguranca-do-zero-a-pratica",     cor: "#5865f2" },
       { nome: "Duolingo",  url: "https://www.duolingo.com/learn",            cor: "#00FF00" },
+      { nome: "Songsterr", url: "https://www.songsterr.com/",           cor: "#38b0de" },
+      { nome: "BananaCifras",  url: "https://www.bananacifras.com/",            cor: "#f4c430" }
     ],
   },
 ];
