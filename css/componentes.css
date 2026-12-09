@@ -84,6 +84,17 @@
   box-shadow: 0 8px 24px color-mix(in srgb, var(--c) 25%, transparent);
 }
 
+.destaque, .tile { transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+.destaque:hover, .tile:hover {
+  transform: translateY(-2px);
+  border-color: var(--c);
+  box-shadow: 0 6px 24px -6px var(--c);
+}
+.destaque kbd {
+  margin-left: auto; opacity: .45; font-size: .75em;
+  border: 1px solid currentColor; border-radius: 4px; padding: 0 5px;
+}
+
 /* === CARDS (metas, notas, xadrez) === */
 .card {
   background: var(--card);
