@@ -1,6 +1,7 @@
 // Edite aqui para adicionar, remover ou reordenar links.
 const DESTAQUES = [
   { nome: "YouTube",  desc: "Videos",   url: "https://youtube.com",        cor: "#ff0000" },
+  { nome: "Muse",   desc: "Assistente de IA", url: "https://muse.ai/",     cor: "#5C1A24" },
   { nome: "YouTube Music", desc: "Sua música",       url: "https://music.youtube.com", cor: "#ff0033" },
   { nome: "ChatGPT",  desc: "Assistente de IA",   url: "https://chatgpt.com",        cor: "#10a37f" },
   { nome: "Claude",        desc: "Assistente de IA", url: "https://claude.ai",         cor: "#d97757" },
