@@ -39,20 +39,24 @@
 .icone img { width: 60%; height: 60%; object-fit: contain; }
 
 /* === DESTAQUES (mais usados) === */
-.destaques { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.destaques { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 12px; }
 .destaque {
-  display: flex; align-items: center; gap: 16px;
-  padding: 20px;
+  position: relative;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  aspect-ratio: 1;
+  padding: 16px 8px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: linear-gradient(135deg, color-mix(in srgb, var(--c) 18%, var(--card)), var(--card));
   color: var(--text);
   text-decoration: none;
+  text-align: center;
+  font-size: 13px; font-weight: 600;
   transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
 }
-.destaque .icone { width: 56px; height: 56px; }
-.destaque strong { display: block; font-size: 17px; }
-.destaque span.desc { color: var(--muted); font-size: 13px; }
+.destaque .icone { width: 48px; height: 48px; }
+.destaque strong { display: block; font-size: 13px; line-height: 1.2; }
+.destaque span.desc { display: none; }
 .destaque:hover {
   transform: translateY(-2px);
   border-color: var(--c);
@@ -91,7 +95,8 @@
   box-shadow: 0 6px 24px -6px var(--c);
 }
 .destaque kbd {
-  margin-left: auto; opacity: .45; font-size: .75em;
+  position: absolute; top: 8px; right: 8px;
+  opacity: .45; font-size: .75em;
   border: 1px solid currentColor; border-radius: 4px; padding: 0 5px;
 }
 
@@ -175,5 +180,5 @@ textarea { width: 100%; height: 140px; resize: vertical; font-size: 15px; line-h
 .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
 
 @media (max-width: 520px) {
-  .destaques { grid-template-columns: 1fr; }
+  .destaques { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
 }
